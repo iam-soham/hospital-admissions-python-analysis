@@ -63,7 +63,7 @@ Exploratory analysis of 120,000 hospital admissions (2015–2024) across 33 hosp
 
 ## How to run
 
-1. Download the [dataset from Kaggle](https://www.kaggle.com/datasets/digutlaranjithkumar/india-hospitalreadmission-dataset-20152024).
+1. Download the [dataset from Kaggle](https://www.kaggle.com/datasets/digutlaranjithkumar/india-hospital-readmission-dataset-20152024).
 2. Place the CSV files in the same folder as the notebook.
 3. Install the libraries: `pip install pandas numpy matplotlib jupyter`
 4. Open `hospital_admissions_analysis.ipynb` and run all cells.
